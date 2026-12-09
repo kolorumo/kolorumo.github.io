@@ -84,6 +84,16 @@ h2{font-weight:800;font-size:clamp(32px,4.6vw,48px);line-height:1.08;margin:0 0 
 .flip.on:hover .flip-in,.flip.on:focus-visible .flip-in{transform:rotateY(160deg)}
 /* no badge: tapping the book turns it; the little nudge shows it can move */
 .flip:focus-visible{outline:3px solid #ff6fa5;outline-offset:8px;border-radius:10px}
+/* tapping a book opens it big, so the back cover can be read; tap again to turn it, × or outside to close */
+#bookview{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;background:rgba(45,27,105,.82);padding:16px}
+#bookview.open{display:flex}
+#bookview .flip{width:min(94vw,calc((100vh - 40px)*700/989),760px);margin:0;transform:none;animation:none}
+#bookview .flip:not(.on) .flip-in{animation:none}
+#bookview .flip:hover .flip-in{transform:none}#bookview .flip.on:hover .flip-in{transform:rotateY(180deg)}
+#bookview .face{box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.bv-close{all:unset;position:fixed;top:14px;right:16px;width:52px;height:52px;border-radius:50%;background:#fff;border:3px solid var(--ink);box-shadow:0 4px 0 var(--ink);display:grid;place-items:center;cursor:pointer;font-size:30px;font-weight:800;line-height:1;color:var(--ink);z-index:61}
+.bv-close:focus-visible{outline:3px solid #ff6fa5;outline-offset:3px}
+body.bv-lock{overflow:hidden}
 @keyframes nudge{0%,78%,100%{transform:rotateY(0)}84%{transform:rotateY(-26deg)}90%{transform:rotateY(4deg)}95%{transform:rotateY(-8deg)}}
 .book.uni{background:var(--blush)}
 .book.dino{background:var(--sky)}
@@ -289,6 +299,7 @@ footer a{font-weight:600}
 </section>
 </main>
 
+<div id="bookview" role="dialog" aria-modal="true" aria-label="Virar o livro para ver a contracapa"><button class="bv-close" type="button" aria-label="Fechar">×</button><button class="flip" type="button" aria-pressed="false" aria-label="Virar o livro para ver a contracapa"><span class="flip-in"><img class="face front" alt=""><img class="face back" alt=""></span></button></div>
 <footer>
   <div class="wrap">
     <div><svg class="eyes foot" style="" viewBox="14 42 278 232" aria-hidden="true"><circle cx="100" cy="128" r="78" fill="#a06cf5" stroke="#2d1b69" stroke-width="12"/><circle cx="100" cy="128" r="46.8" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="19.6" transform="translate(0 4)"><circle cx="100" cy="128" r="24.2" fill="#2d1b69"/><circle cx="109.7" cy="118.3" r="7.8" fill="#fff"/></g><clipPath id="ep9"><circle cx="212" cy="146" r="65"/></clipPath><circle cx="212" cy="146" r="70" fill="#fff"/><g clip-path="url(#ep9)" stroke="#ff6fa5" stroke-width="24" stroke-linecap="round"><path d="M142 128.5 L282 184.5"/><path d="M142 177.5 L240.0 230.0"/></g><circle cx="212" cy="146" r="70" fill="none" stroke="#2d1b69" stroke-width="12"/><circle cx="212" cy="146" r="42.0" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="17.3" transform="translate(0 4)"><circle cx="212" cy="146" r="21.7" fill="#2d1b69"/><circle cx="220.7" cy="137.3" r="7.0" fill="#fff"/></g><path d="M124 238 Q160 262 196 238" fill="none" stroke="#2d1b69" stroke-width="11" stroke-linecap="round"/></svg>© 2026 Verko Studio · Kolorumo</div>
@@ -312,7 +323,22 @@ footer a{font-weight:600}
   }
   window.addEventListener('pointermove',function(e){px=e.clientX;py=e.clientY;if(!raf)raf=requestAnimationFrame(look);},{passive:true});
 })();
-document.querySelectorAll('.flip').forEach(function(b){b.addEventListener('click',function(){var on=b.classList.toggle('on');b.setAttribute('aria-pressed',on?'true':'false')})});
+(function(){
+  var bv=document.getElementById('bookview'), big=bv.querySelector('.flip'), last=null, t=0;
+  function set(on){big.classList.toggle('on',on);big.setAttribute('aria-pressed',on?'true':'false')}
+  function close(){bv.classList.remove('open');document.body.classList.remove('bv-lock');clearTimeout(t);if(last)last.focus()}
+  document.querySelectorAll('.books .flip').forEach(function(b){b.addEventListener('click',function(){
+    var f=b.querySelector('.front'),k=b.querySelector('.back');
+    big.querySelector('.front').src=f.currentSrc||f.src;big.querySelector('.front').alt=f.alt;
+    big.querySelector('.back').src=k.currentSrc||k.src;big.querySelector('.back').alt=k.alt;
+    last=b;set(false);bv.classList.add('open');document.body.classList.add('bv-lock');big.focus();
+    t=setTimeout(function(){set(true)},450);   // opens on the cover, then turns to show the back
+  })});
+  big.addEventListener('click',function(e){e.stopPropagation();clearTimeout(t);set(!big.classList.contains('on'))});
+  bv.querySelector('.bv-close').addEventListener('click',close);
+  bv.addEventListener('click',function(e){if(e.target===bv)close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&bv.classList.contains('open'))close()});
+})();
 </script>
 <script>document.querySelectorAll(".lang a").forEach(function(a){a.addEventListener("click",function(){try{localStorage.setItem("kolorumo-lang",a.dataset.l)}catch(e){}})})</script>
 </body>
