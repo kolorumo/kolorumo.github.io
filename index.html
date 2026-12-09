@@ -35,7 +35,8 @@ header .logo img{height:38px;width:auto}
 nav{display:flex;gap:6px}
 nav a{text-decoration:none;font-weight:600;padding:6px 14px;border-radius:999px}
 nav a:hover{background:var(--lilac)}
-@media (max-width:640px){nav a.hide-sm{display:none} header .logo img{height:30px}}
+@media (max-width:640px){nav{gap:0} nav a{font-size:16px;padding:6px 9px} nav a .long{display:none} header .logo img{height:28px}}
+@media (max-width:360px){nav a{padding:6px 6px;font-size:15px} header .logo img{height:24px}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;text-align:center;padding:72px 0 88px}
@@ -99,6 +100,18 @@ h2{font-weight:800;font-size:clamp(32px,4.6vw,48px);line-height:1.08;margin:0 0 
 .mail:hover{background:var(--sky)}
 .quote{font-weight:800;font-size:28px;line-height:1.15;margin:22px 0 0;color:var(--pink)}
 
+/* the Kolorumo eyes */
+.eyes{position:absolute;pointer-events:none;overflow:visible;z-index:2}
+.eyes .pupil{transition:transform .12s ease-out}
+.eyes.hero-face{right:7%;bottom:22px;width:150px}
+@media (max-width:720px){.eyes.hero-face{width:92px;right:5%;bottom:14px}}
+.book,.card{position:relative}
+.eyes.peek{top:-44px;width:84px}
+.book .eyes.peek{right:34px}
+.card .eyes.peek{left:30px}
+.eyes.foot{position:static;display:inline-block;width:38px;vertical-align:middle;margin-right:8px}
+@media (prefers-reduced-motion:reduce){.eyes .pupil{transition:none}}
+
 footer{border-top:3px solid var(--ink);padding:28px 0 40px;font-size:16px;color:var(--ink-soft)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{font-weight:600}
@@ -111,7 +124,7 @@ footer a{font-weight:600}
     <a class="logo" href="/" aria-label="Kolorumo home"><img src="/kolorumo-logo.svg" alt="Kolorumo" width="200" height="40"></a>
     <nav>
       <a href="#books">Books</a>
-      <a href="#free" class="hide-sm">Free activities</a>
+      <a href="#free">Free<span class="long"> activities</span></a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -123,7 +136,7 @@ footer a{font-weight:600}
   <svg class="deco far" style="left:6%;top:70px" width="74" height="74" viewBox="-40 -40 80 80" aria-hidden="true"><path d="M0-32 9-10 32-9 14 5 20 28 0 15-20 28-14 5-32-9-9-10Z" fill="#ffd23f" stroke="#2d1b69" stroke-width="5" stroke-linejoin="round" transform="rotate(-12)"/></svg>
   <svg class="deco far" style="right:7%;top:96px" width="64" height="58" viewBox="-34 -30 68 60" aria-hidden="true"><path d="M0 24C-30 4-28-22-12-22-4-22 0-14 0-12 0-14 4-22 12-22 28-22 30 4 0 24Z" fill="#ff6fa5" stroke="#2d1b69" stroke-width="5" stroke-linejoin="round" transform="rotate(10)"/></svg>
   <svg class="deco" style="left:12%;bottom:40px" width="120" height="40" viewBox="0 0 120 40" aria-hidden="true"><path d="M6 26c12-18 22-18 30 0s20 18 28 0 20-18 28 0 14 12 22 4" fill="none" stroke="#35c9d6" stroke-width="8" stroke-linecap="round"/></svg>
-  <svg class="deco far" style="right:12%;bottom:46px" width="90" height="50" viewBox="0 0 90 50" aria-hidden="true"><circle cx="14" cy="30" r="9" fill="#a06cf5" stroke="#2d1b69" stroke-width="4"/><circle cx="44" cy="16" r="7" fill="#ff9f43" stroke="#2d1b69" stroke-width="4"/><circle cx="72" cy="32" r="10" fill="#3db4f2" stroke="#2d1b69" stroke-width="4"/></svg>
+  <svg class="eyes hero-face" style="" viewBox="14 42 278 232" aria-hidden="true"><circle cx="100" cy="128" r="78" fill="#a06cf5" stroke="#2d1b69" stroke-width="12"/><circle cx="100" cy="128" r="46.8" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="19.6" transform="translate(0 4)"><circle cx="100" cy="128" r="24.2" fill="#2d1b69"/><circle cx="109.7" cy="118.3" r="7.8" fill="#fff"/></g><clipPath id="ep1"><circle cx="212" cy="146" r="65"/></clipPath><circle cx="212" cy="146" r="70" fill="#fff"/><g clip-path="url(#ep1)" stroke="#ff6fa5" stroke-width="24" stroke-linecap="round"><path d="M142 128.5 L282 184.5"/><path d="M142 177.5 L240.0 230.0"/></g><circle cx="212" cy="146" r="70" fill="none" stroke="#2d1b69" stroke-width="12"/><circle cx="212" cy="146" r="42.0" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="17.3" transform="translate(0 4)"><circle cx="212" cy="146" r="21.7" fill="#2d1b69"/><circle cx="220.7" cy="137.3" r="7.0" fill="#fff"/></g><path d="M124 238 Q160 262 196 238" fill="none" stroke="#2d1b69" stroke-width="11" stroke-linecap="round"/></svg>
   <div class="wrap">
     <h1>Pencil-and-paper fun for kids <span class="mark">3+</span></h1>
     <p>Activity books full of drawing, mazes, dot-to-dot, counting and coloring. Made for quiet time at the table.</p>
@@ -141,12 +154,14 @@ footer a{font-weight:600}
     <p class="lead">Each book has four friends to meet and four chapters that go from easy to a little trickier.</p>
     <div class="books">
       <article class="book uni">
+        <svg class="eyes peek" style="" viewBox="14 42 278 182" aria-hidden="true"><circle cx="100" cy="128" r="78" fill="#a06cf5" stroke="#2d1b69" stroke-width="12"/><circle cx="100" cy="128" r="46.8" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="19.6" transform="translate(0 4)"><circle cx="100" cy="128" r="24.2" fill="#2d1b69"/><circle cx="109.7" cy="118.3" r="7.8" fill="#fff"/></g><clipPath id="ep3"><circle cx="212" cy="146" r="65"/></clipPath><circle cx="212" cy="146" r="70" fill="#fff"/><g clip-path="url(#ep3)" stroke="#ff6fa5" stroke-width="24" stroke-linecap="round"><path d="M142 128.5 L282 184.5"/><path d="M142 177.5 L240.0 230.0"/></g><circle cx="212" cy="146" r="70" fill="none" stroke="#2d1b69" stroke-width="12"/><circle cx="212" cy="146" r="42.0" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="17.3" transform="translate(0 4)"><circle cx="212" cy="146" r="21.7" fill="#2d1b69"/><circle cx="220.7" cy="137.3" r="7.0" fill="#fff"/></g></svg>
         <img class="cover" src="/play-with-unicorns.jpg" alt="Cover of Kolorumo: Play with Unicorns" width="700" height="989" loading="lazy">
         <h3>Play with Unicorns</h3>
         <p class="meta">Activity book · ages 3+ · Kolorumo 1</p>
         <span class="badge">Coming soon on Amazon</span>
       </article>
       <article class="book dino">
+        <svg class="eyes peek" style="" viewBox="14 42 278 182" aria-hidden="true"><circle cx="100" cy="128" r="78" fill="#a06cf5" stroke="#2d1b69" stroke-width="12"/><circle cx="100" cy="128" r="46.8" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="19.6" transform="translate(0 4)"><circle cx="100" cy="128" r="24.2" fill="#2d1b69"/><circle cx="109.7" cy="118.3" r="7.8" fill="#fff"/></g><clipPath id="ep5"><circle cx="212" cy="146" r="65"/></clipPath><circle cx="212" cy="146" r="70" fill="#fff"/><g clip-path="url(#ep5)" stroke="#ff6fa5" stroke-width="24" stroke-linecap="round"><path d="M142 128.5 L282 184.5"/><path d="M142 177.5 L240.0 230.0"/></g><circle cx="212" cy="146" r="70" fill="none" stroke="#2d1b69" stroke-width="12"/><circle cx="212" cy="146" r="42.0" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="17.3" transform="translate(0 4)"><circle cx="212" cy="146" r="21.7" fill="#2d1b69"/><circle cx="220.7" cy="137.3" r="7.0" fill="#fff"/></g></svg>
         <img class="cover" src="/play-with-dinosaurs.jpg" alt="Cover of Kolorumo: Play with Dinosaurs" width="700" height="989" loading="lazy">
         <h3>Play with Dinosaurs</h3>
         <p class="meta">Activity book · ages 3+ · Kolorumo 2</p>
@@ -213,6 +228,7 @@ footer a{font-weight:600}
       <p class="quote">Your book, your rules.</p>
     </div>
     <div class="card">
+      <svg class="eyes peek" style="" viewBox="14 42 278 182" aria-hidden="true"><circle cx="100" cy="128" r="78" fill="#a06cf5" stroke="#2d1b69" stroke-width="12"/><circle cx="100" cy="128" r="46.8" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="19.6" transform="translate(0 4)"><circle cx="100" cy="128" r="24.2" fill="#2d1b69"/><circle cx="109.7" cy="118.3" r="7.8" fill="#fff"/></g><clipPath id="ep7"><circle cx="212" cy="146" r="65"/></clipPath><circle cx="212" cy="146" r="70" fill="#fff"/><g clip-path="url(#ep7)" stroke="#ff6fa5" stroke-width="24" stroke-linecap="round"><path d="M142 128.5 L282 184.5"/><path d="M142 177.5 L240.0 230.0"/></g><circle cx="212" cy="146" r="70" fill="none" stroke="#2d1b69" stroke-width="12"/><circle cx="212" cy="146" r="42.0" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="17.3" transform="translate(0 4)"><circle cx="212" cy="146" r="21.7" fill="#2d1b69"/><circle cx="220.7" cy="137.3" r="7.0" fill="#fff"/></g></svg>
       <h3>Say hello</h3>
       <p style="margin:0 0 14px;color:var(--ink-soft)">Questions about the books, ideas or feedback? We'd love to hear from you.</p>
       <a class="mail" href="mailto:info@kolorumo.com">info@kolorumo.com</a>
@@ -223,10 +239,27 @@ footer a{font-weight:600}
 
 <footer>
   <div class="wrap">
-    <div>© 2026 Verko Studio · Kolorumo</div>
+    <div><svg class="eyes foot" style="" viewBox="14 42 278 232" aria-hidden="true"><circle cx="100" cy="128" r="78" fill="#a06cf5" stroke="#2d1b69" stroke-width="12"/><circle cx="100" cy="128" r="46.8" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="19.6" transform="translate(0 4)"><circle cx="100" cy="128" r="24.2" fill="#2d1b69"/><circle cx="109.7" cy="118.3" r="7.8" fill="#fff"/></g><clipPath id="ep9"><circle cx="212" cy="146" r="65"/></clipPath><circle cx="212" cy="146" r="70" fill="#fff"/><g clip-path="url(#ep9)" stroke="#ff6fa5" stroke-width="24" stroke-linecap="round"><path d="M142 128.5 L282 184.5"/><path d="M142 177.5 L240.0 230.0"/></g><circle cx="212" cy="146" r="70" fill="none" stroke="#2d1b69" stroke-width="12"/><circle cx="212" cy="146" r="42.0" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="17.3" transform="translate(0 4)"><circle cx="212" cy="146" r="21.7" fill="#2d1b69"/><circle cx="220.7" cy="137.3" r="7.0" fill="#fff"/></g><path d="M124 238 Q160 262 196 238" fill="none" stroke="#2d1b69" stroke-width="11" stroke-linecap="round"/></svg>© 2026 Verko Studio · Kolorumo</div>
     <div><a href="/privacy.html">Privacy</a> · <a href="mailto:info@kolorumo.com">info@kolorumo.com</a></div>
   </div>
 </footer>
 
+<script>
+(function(){
+  var pupils=[].slice.call(document.querySelectorAll('.eyes .pupil'));
+  if(!pupils.length||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var raf=0,px=0,py=0;
+  function look(){
+    raf=0;
+    pupils.forEach(function(g){
+      var c=g.querySelector('circle'),r=c.getBoundingClientRect();
+      var dx=px-(r.left+r.width/2),dy=py-(r.top+r.height/2),d=Math.hypot(dx,dy)||1;
+      var m=+g.getAttribute('data-max'),k=Math.min(1,d/180);
+      g.setAttribute('transform','translate('+(dx/d*m*k).toFixed(1)+' '+(dy/d*m*k).toFixed(1)+')');
+    });
+  }
+  window.addEventListener('pointermove',function(e){px=e.clientX;py=e.clientY;if(!raf)raf=requestAnimationFrame(look);},{passive:true});
+})();
+</script>
 </body>
 </html>
