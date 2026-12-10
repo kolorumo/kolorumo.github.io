@@ -99,6 +99,16 @@ body.bv-lock{overflow:hidden}
 .book.dino{background:var(--sky)}
 .book h3{font-weight:800;font-size:30px;margin:0 0 4px}
 .book .meta{color:var(--ink-soft);margin:0 0 16px;font-size:17px}
+.btn.buy{background:var(--yellow);color:var(--ink);display:inline-flex;align-items:center;gap:10px;font-size:19px;padding:12px 26px 12px 20px}
+.btn.buy svg{width:26px;height:26px;flex:none}
+.avail{display:inline-block;font-weight:800;font-size:15px;color:#fff;background:#2fae6b;border:3px solid var(--ink);border-radius:999px;padding:3px 14px;margin:0 0 14px}
+.buyrow{display:flex;flex-direction:column;align-items:center;gap:10px}
+.stores{font-size:15px;color:var(--ink-soft)}
+.stores summary{cursor:pointer;list-style:none;text-decoration:underline;text-underline-offset:3px}
+.stores summary::-webkit-details-marker{display:none}
+.stores div{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:8px}
+.stores a{color:var(--ink);font-weight:700;text-decoration:none;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:2px 10px}
+.localsoon{font-size:15px;color:var(--ink-soft);margin:2px 0 0}
 .badge{display:inline-block;font-weight:800;font-size:16px;background:var(--yellow);border:3px solid var(--ink);border-radius:999px;padding:4px 16px}
 
 /* inside */
@@ -221,7 +231,7 @@ footer a{font-weight:600}
         <button class="flip" type="button" aria-pressed="false" aria-label="Virar o livro para ver a contracapa"><span class="flip-in"><img class="face front" src="/cover-dino-pt.jpg" alt="Kolorumo: Brinca com Dinossauros" width="700" height="989" loading="lazy"><img class="face back" src="/back-dino-pt.jpg" alt="Contracapa · Kolorumo: Brinca com Dinossauros" width="700" height="989" loading="lazy"></span></button>
         <h3>Brinca com Dinossauros</h3>
         <p class="meta">Livro de atividades · a partir dos 3 anos · Kolorumo 2</p>
-        <span class="badge">Em breve na Amazon</span>
+        <span class="avail">Já à venda em inglês</span><div class="buyrow"><a class="btn buy" href="https://www.amazon.es/dp/B0HVJ99C62" data-asin="B0HVJ99C62" data-stores='["com", "es", "fr", "de", "co.uk"]' rel="noopener" target="_blank"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M2 4h4l3 12h11l3-8H8" fill="none" stroke="#2d1b69" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10.5" cy="21" r="2" fill="#2d1b69"/><circle cx="18.5" cy="21" r="2" fill="#2d1b69"/></svg>Comprar na Amazon</a><details class="stores"><summary>Outras lojas Amazon</summary><div><a href="https://www.amazon.com/dp/B0HVJ99C62" rel="noopener" target="_blank">Amazon.com</a><a href="https://www.amazon.es/dp/B0HVJ99C62" rel="noopener" target="_blank">Amazon.es</a><a href="https://www.amazon.fr/dp/B0HVJ99C62" rel="noopener" target="_blank">Amazon.fr</a><a href="https://www.amazon.de/dp/B0HVJ99C62" rel="noopener" target="_blank">Amazon.de</a><a href="https://www.amazon.co.uk/dp/B0HVJ99C62" rel="noopener" target="_blank">Amazon.co.uk</a></div></details></div><p class="localsoon">A edição em português chega em breve.</p>
       </article>
     </div>
   </div>
@@ -340,6 +350,10 @@ footer a{font-weight:600}
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&bv.classList.contains('open'))close()});
 })();
 </script>
+<script>(function(){var b=document.querySelector(".btn.buy");if(!b)return;var S=JSON.parse(b.dataset.stores),
+l=(navigator.language||"").toLowerCase(),pg=document.documentElement.lang,
+want=/^(pt|es|ca|gl|eu)/.test(l)?"es":/^fr/.test(l)?"fr":/^de/.test(l)?"de":/^it/.test(l)?"it":/^en-(gb|ie)/.test(l)?"co.uk":/^en/.test(l)?"com":(pg==="fr"?"fr":(pg==="pt"||pg==="es")?"es":"com");
+if(S.indexOf(want)<0)want="com";b.href="https://www.amazon."+want+"/dp/"+b.dataset.asin})()</script>
 <script>document.querySelectorAll(".lang a").forEach(function(a){a.addEventListener("click",function(){try{localStorage.setItem("kolorumo-lang",a.dataset.l)}catch(e){}})})</script>
 </body>
 </html>
