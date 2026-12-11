@@ -225,7 +225,7 @@ footer a{font-weight:600}
         <button class="flip" type="button" aria-pressed="false" aria-label="Turn the book over to see the back cover"><span class="flip-in"><img class="face front" src="/cover-uni-en.jpg" alt="Kolorumo: Play with Unicorns" width="700" height="989" loading="lazy"><img class="face back" src="/back-uni-en.jpg" alt="Back cover · Kolorumo: Play with Unicorns" width="700" height="989" loading="lazy"></span></button>
         <h3>Play with Unicorns</h3>
         <p class="meta">Activity book · ages 3+ · Kolorumo 1</p>
-        <span class="badge">Coming soon on Amazon</span>
+        <div class="buyrow"><a class="btn buy" href="https://www.amazon.com/dp/B0HVKPCPZK" data-asin="B0HVKPCPZK" data-stores='["com", "es"]' rel="noopener" target="_blank"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M2 4h4l3 12h11l3-8H8" fill="none" stroke="#2d1b69" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10.5" cy="21" r="2" fill="#2d1b69"/><circle cx="18.5" cy="21" r="2" fill="#2d1b69"/></svg>Buy on Amazon</a><details class="stores"><summary>Other Amazon stores</summary><div><a href="https://www.amazon.com/dp/B0HVKPCPZK" rel="noopener" target="_blank">Amazon.com</a><a href="https://www.amazon.es/dp/B0HVKPCPZK" rel="noopener" target="_blank">Amazon.es</a></div></details></div>
       </article>
       <article class="book dino">
         <svg class="eyes peek" style="" viewBox="14 42 278 182" aria-hidden="true"><circle cx="100" cy="128" r="78" fill="#a06cf5" stroke="#2d1b69" stroke-width="12"/><circle cx="100" cy="128" r="46.8" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="19.6" transform="translate(0 4)"><circle cx="100" cy="128" r="24.2" fill="#2d1b69"/><circle cx="109.7" cy="118.3" r="7.8" fill="#fff"/></g><clipPath id="ep5"><circle cx="212" cy="146" r="65"/></clipPath><circle cx="212" cy="146" r="70" fill="#fff"/><g clip-path="url(#ep5)" stroke="#ff6fa5" stroke-width="24" stroke-linecap="round"><path d="M142 128.5 L282 184.5"/><path d="M142 177.5 L240.0 230.0"/></g><circle cx="212" cy="146" r="70" fill="none" stroke="#2d1b69" stroke-width="12"/><circle cx="212" cy="146" r="42.0" fill="#fff" stroke="#2d1b69" stroke-width="10"/><g class="pupil" data-max="17.3" transform="translate(0 4)"><circle cx="212" cy="146" r="21.7" fill="#2d1b69"/><circle cx="220.7" cy="137.3" r="7.0" fill="#fff"/></g></svg>
@@ -351,10 +351,10 @@ footer a{font-weight:600}
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&bv.classList.contains('open'))close()});
 })();
 </script>
-<script>(function(){var b=document.querySelector(".btn.buy");if(!b)return;var S=JSON.parse(b.dataset.stores),
+<script>document.querySelectorAll(".btn.buy").forEach(function(b){var S=JSON.parse(b.dataset.stores),
 l=(navigator.language||"").toLowerCase(),pg=document.documentElement.lang,
 want=/^(pt|es|ca|gl|eu)/.test(l)?"es":/^fr/.test(l)?"fr":/^de/.test(l)?"de":/^it/.test(l)?"it":/^en-(gb|ie)/.test(l)?"co.uk":/^en/.test(l)?"com":(pg==="fr"?"fr":(pg==="pt"||pg==="es")?"es":"com");
-if(S.indexOf(want)<0)want="com";b.href="https://www.amazon."+want+"/dp/"+b.dataset.asin})()</script>
+if(S.indexOf(want)<0)want="com";b.href="https://www.amazon."+want+"/dp/"+b.dataset.asin})</script>
 <script>document.querySelectorAll(".lang a").forEach(function(a){a.addEventListener("click",function(){try{localStorage.setItem("kolorumo-lang",a.dataset.l)}catch(e){}})})</script>
 </body>
 </html>
