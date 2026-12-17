@@ -56,14 +56,13 @@ nav a:hover{background:var(--lilac)}
 .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .btn{display:inline-block;text-decoration:none;font-weight:800;font-size:18px;padding:12px 26px;border-radius:999px;border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink);transition:transform .12s,box-shadow .12s}
 .btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--ink)}
-.btn.primary{background:var(--pink);color:#fff}
+.btn.primary{background:var(--pink);color:var(--ink)}
 .btn.light{background:#fff}
 .deco{position:absolute;pointer-events:none}
 @media (max-width:720px){.deco.far{display:none}}
 
 /* sections */
 section{padding:80px 0;scroll-margin-top:72px}
-.eyebrow{display:inline-block;font-weight:800;font-size:15px;letter-spacing:2px;text-transform:uppercase;background:var(--ink);color:#fff;border-radius:999px;padding:4px 14px;margin-bottom:14px}
 h2{font-weight:800;font-size:clamp(32px,4.6vw,48px);line-height:1.08;margin:0 0 14px}
 .lead{color:var(--ink-soft);font-size:20px;max-width:46ch;margin:0}
 .center{text-align:center}.center .lead{margin:0 auto}
@@ -126,7 +125,7 @@ body.bv-lock{overflow:hidden}
 @media (max-width:860px){.inside{grid-template-columns:repeat(2,1fr)}}
 .tile{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:22px 20px;text-align:left}
 .tile svg{width:52px;height:52px;margin-bottom:8px}
-.tile h4{font-weight:800;font-size:21px;margin:0 0 4px;line-height:1.2}
+.tile h3{font-weight:800;font-size:21px;margin:0 0 4px;line-height:1.2}
 .tile p{margin:0;font-size:16px;color:var(--ink-soft);line-height:1.45}
 
 /* free */
@@ -224,7 +223,6 @@ footer a{font-weight:600}
 
 <section id="books">
   <div class="wrap center">
-    <span class="eyebrow">The books</span>
     <h2>Pick a world to play in</h2>
     <p class="lead">Each book has four friends to meet and four chapters that go from easy to a little trickier.</p>
     <div class="books">
@@ -248,25 +246,24 @@ footer a{font-weight:600}
 
 <section id="inside">
   <div class="wrap">
-    <span class="eyebrow">Inside</span>
     <h2>Draw, trace, play and color</h2>
     <p class="lead">One activity per page, printed on one side, so markers won't spoil the next one.</p>
     <div class="inside">
       <div class="tile">
         <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="8" y="30" width="34" height="10" rx="5" transform="rotate(-38 25 35)" fill="#a06cf5" stroke="#2d1b69" stroke-width="4"/><path d="M8 44l4-9 5 6Z" fill="#2d1b69"/></svg>
-        <h4>Draw step by step</h4><p>Simple shapes that turn into a new friend.</p>
+        <h3>Draw step by step</h3><p>Simple shapes that turn into a new friend.</p>
       </div>
       <div class="tile">
         <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="5" y="5" width="42" height="42" rx="8" fill="#fff" stroke="#2d1b69" stroke-width="4"/><path d="M5 18h24M23 30h24M15 30v17M33 5v13" stroke="#2d1b69" stroke-width="4" stroke-linecap="round"/><circle cx="11" cy="11" r="3.5" fill="#ff6fa5"/></svg>
-        <h4>Mazes</h4><p>Find the way through, with a pencil or a finger.</p>
+        <h3>Mazes</h3><p>Find the way through, with a pencil or a finger.</p>
       </div>
       <div class="tile">
         <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M10 40 18 12 34 16 42 38" fill="none" stroke="#2d1b69" stroke-width="3" stroke-dasharray="4 5" stroke-linecap="round"/><circle cx="10" cy="40" r="5" fill="#35c9d6" stroke="#2d1b69" stroke-width="3"/><circle cx="18" cy="12" r="5" fill="#ffd23f" stroke="#2d1b69" stroke-width="3"/><circle cx="34" cy="16" r="5" fill="#ff9f43" stroke="#2d1b69" stroke-width="3"/><circle cx="42" cy="38" r="5" fill="#ff6fa5" stroke="#2d1b69" stroke-width="3"/></svg>
-        <h4>Dot-to-dot</h4><p>Join the numbers and watch a picture appear.</p>
+        <h3>Dot-to-dot</h3><p>Join the numbers and watch a picture appear.</p>
       </div>
       <div class="tile">
         <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 6 32 20 47 21 35 30 39 45 26 37 13 45 17 30 5 21 20 20Z" fill="#ffd23f" stroke="#2d1b69" stroke-width="4" stroke-linejoin="round"/></svg>
-        <h4>Count, spot and color</h4><p>Counting games, shadows, differences and big scenes to color.</p>
+        <h3>Count, spot and color</h3><p>Counting games, shadows, differences and big scenes to color.</p>
       </div>
     </div>
   </div>
@@ -275,7 +272,6 @@ footer a{font-weight:600}
 <section id="free">
   <div class="wrap free">
     <div>
-      <span class="eyebrow">Free</span>
       <h2>Free activities to print</h2>
       <p class="lead">We share new printable activities on our social pages. Print them, grab a pencil and play.</p>
       <div class="socials">
@@ -297,7 +293,6 @@ footer a{font-weight:600}
 <section id="about">
   <div class="wrap about">
     <div>
-      <span class="eyebrow">About us</span>
       <h2>Hello, we're Kolorumo</h2>
       <p class="lead">Kolorumo is a collection of activity books by Verko Studio, a small independent studio. We make books to draw, color and play in, for children aged 3 and up, and we share free activities on our social pages.</p>
       <div class="name">
