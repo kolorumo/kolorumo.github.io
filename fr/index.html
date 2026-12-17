@@ -55,14 +55,13 @@ nav a:hover{background:var(--lilac)}
 .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .btn{display:inline-block;text-decoration:none;font-weight:800;font-size:18px;padding:12px 26px;border-radius:999px;border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink);transition:transform .12s,box-shadow .12s}
 .btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--ink)}
-.btn.primary{background:var(--pink);color:#fff}
+.btn.primary{background:var(--pink);color:var(--ink)}
 .btn.light{background:#fff}
 .deco{position:absolute;pointer-events:none}
 @media (max-width:720px){.deco.far{display:none}}
 
 /* sections */
 section{padding:80px 0;scroll-margin-top:72px}
-.eyebrow{display:inline-block;font-weight:800;font-size:15px;letter-spacing:2px;text-transform:uppercase;background:var(--ink);color:#fff;border-radius:999px;padding:4px 14px;margin-bottom:14px}
 h2{font-weight:800;font-size:clamp(32px,4.6vw,48px);line-height:1.08;margin:0 0 14px}
 .lead{color:var(--ink-soft);font-size:20px;max-width:46ch;margin:0}
 .center{text-align:center}.center .lead{margin:0 auto}
@@ -125,7 +124,7 @@ body.bv-lock{overflow:hidden}
 @media (max-width:860px){.inside{grid-template-columns:repeat(2,1fr)}}
 .tile{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:22px 20px;text-align:left}
 .tile svg{width:52px;height:52px;margin-bottom:8px}
-.tile h4{font-weight:800;font-size:21px;margin:0 0 4px;line-height:1.2}
+.tile h3{font-weight:800;font-size:21px;margin:0 0 4px;line-height:1.2}
 .tile p{margin:0;font-size:16px;color:var(--ink-soft);line-height:1.45}
 
 /* free */
@@ -223,7 +222,6 @@ footer a{font-weight:600}
 
 <section id="books">
   <div class="wrap center">
-    <span class="eyebrow">Les livres</span>
     <h2>Choisis un monde pour jouer</h2>
     <p class="lead">Chaque livre a quatre amis à rencontrer et quatre chapitres qui vont du plus facile au un peu plus difficile.</p>
     <div class="books">
@@ -247,25 +245,24 @@ footer a{font-weight:600}
 
 <section id="inside">
   <div class="wrap">
-    <span class="eyebrow">À l'intérieur</span>
     <h2>Dessiner, tracer, jouer et colorier</h2>
     <p class="lead">Une activité par page, imprimée d'un seul côté, pour que les feutres n'abîment pas la suivante.</p>
     <div class="inside">
       <div class="tile">
         <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="8" y="30" width="34" height="10" rx="5" transform="rotate(-38 25 35)" fill="#a06cf5" stroke="#2d1b69" stroke-width="4"/><path d="M8 44l4-9 5 6Z" fill="#2d1b69"/></svg>
-        <h4>Dessin étape par étape</h4><p>Des formes simples qui deviennent un nouvel ami.</p>
+        <h3>Dessin étape par étape</h3><p>Des formes simples qui deviennent un nouvel ami.</p>
       </div>
       <div class="tile">
         <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="5" y="5" width="42" height="42" rx="8" fill="#fff" stroke="#2d1b69" stroke-width="4"/><path d="M5 18h24M23 30h24M15 30v17M33 5v13" stroke="#2d1b69" stroke-width="4" stroke-linecap="round"/><circle cx="11" cy="11" r="3.5" fill="#ff6fa5"/></svg>
-        <h4>Labyrinthes</h4><p>Trouver le chemin, avec un crayon ou avec le doigt.</p>
+        <h3>Labyrinthes</h3><p>Trouver le chemin, avec un crayon ou avec le doigt.</p>
       </div>
       <div class="tile">
         <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M10 40 18 12 34 16 42 38" fill="none" stroke="#2d1b69" stroke-width="3" stroke-dasharray="4 5" stroke-linecap="round"/><circle cx="10" cy="40" r="5" fill="#35c9d6" stroke="#2d1b69" stroke-width="3"/><circle cx="18" cy="12" r="5" fill="#ffd23f" stroke="#2d1b69" stroke-width="3"/><circle cx="34" cy="16" r="5" fill="#ff9f43" stroke="#2d1b69" stroke-width="3"/><circle cx="42" cy="38" r="5" fill="#ff6fa5" stroke="#2d1b69" stroke-width="3"/></svg>
-        <h4>Points à relier</h4><p>Relier les numéros et voir le dessin apparaître.</p>
+        <h3>Points à relier</h3><p>Relier les numéros et voir le dessin apparaître.</p>
       </div>
       <div class="tile">
         <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 6 32 20 47 21 35 30 39 45 26 37 13 45 17 30 5 21 20 20Z" fill="#ffd23f" stroke="#2d1b69" stroke-width="4" stroke-linejoin="round"/></svg>
-        <h4>Compter, chercher et colorier</h4><p>Jeux de calcul, ombres, différences et grandes scènes à colorier.</p>
+        <h3>Compter, chercher et colorier</h3><p>Jeux de calcul, ombres, différences et grandes scènes à colorier.</p>
       </div>
     </div>
   </div>
@@ -274,7 +271,6 @@ footer a{font-weight:600}
 <section id="free">
   <div class="wrap free">
     <div>
-      <span class="eyebrow">Gratuit</span>
       <h2>Des activités gratuites à imprimer</h2>
       <p class="lead">Nous partageons de nouvelles activités à imprimer sur nos réseaux. Imprimez-les, prenez un crayon et amusez-vous.</p>
       <div class="socials">
@@ -296,7 +292,6 @@ footer a{font-weight:600}
 <section id="about">
   <div class="wrap about">
     <div>
-      <span class="eyebrow">Qui sommes-nous</span>
       <h2>Bonjour, nous sommes Kolorumo</h2>
       <p class="lead">Kolorumo est une collection de cahiers d'activités de Verko Studio, un petit studio indépendant. Nous créons des livres pour dessiner, colorier et jouer, pour les enfants dès 3 ans, et nous partageons des activités gratuites sur nos réseaux.</p>
       <div class="name">
