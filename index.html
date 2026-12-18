@@ -355,5 +355,6 @@ l=(navigator.language||"").toLowerCase(),pg=document.documentElement.lang,
 want=/^(pt|es|ca|gl|eu)/.test(l)?"es":/^fr/.test(l)?"fr":/^de/.test(l)?"de":/^it/.test(l)?"it":/^en-(gb|ie)/.test(l)?"co.uk":/^en/.test(l)?"com":(pg==="fr"?"fr":(pg==="pt"||pg==="es")?"es":"com");
 if(S.indexOf(want)<0)want="com";b.href="https://www.amazon."+want+"/dp/"+b.dataset.asin})</script>
 <script>document.querySelectorAll(".lang a").forEach(function(a){a.addEventListener("click",function(){try{localStorage.setItem("kolorumo-lang",a.dataset.l)}catch(e){}})})</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1bec3649f6724fc5900458c99bed03c0"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
