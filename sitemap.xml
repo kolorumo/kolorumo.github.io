@@ -342,4 +342,40 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/activites/chemins-des-dinosaures/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/activities/dinosaur-pencil-paths/"/>
   </url>
+  <url>
+    <loc>https://kolorumo.com/app-privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/app-privacy.html"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/pt/app-privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/app-privacy.html"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/es/app-privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/app-privacy.html"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/fr/app-privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/app-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/app-privacy.html"/>
+  </url>
 </urlset>
