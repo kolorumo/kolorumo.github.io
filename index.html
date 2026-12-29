@@ -189,7 +189,7 @@ footer a{color:#fff}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{font-weight:600}
 #watch{background:var(--sky)}
-.watch .eps{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:26px 0 22px}
+.watch .eps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;margin:26px 0 22px}
 .watch .ep{font-weight:800;margin:16px 0 0}.watch .note{font-size:15px;color:var(--ink-soft);margin:14px 0 0}
 .player{position:relative;aspect-ratio:16/9;border:3px solid var(--ink);border-radius:18px;box-shadow:0 6px 0 var(--ink);overflow:hidden;background:#fff}
 .player button{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
@@ -308,6 +308,7 @@ footer a{font-weight:600}
     <div class="eps">
       <div><div class="player"><button type="button" data-v="YS1MagsAGvM" aria-label="Play episode 1"><img src="/unicorn-hill-ep01.jpg" width="1280" height="720" alt="Unicorn Hill · The Rainbow With No Colors" loading="lazy"><span class="play"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M11 6l18 11-18 11z" fill="#2d1b69"/></svg></span></button></div><p class="ep">Episode 1: The Rainbow With No Colors</p></div>
       <div><div class="player"><button type="button" data-v="MwBKlTseHHo" aria-label="Play episode 2"><img src="/unicorn-hill-ep02.jpg" width="1280" height="720" alt="Unicorn Hill · Hide and Seek" loading="lazy"><span class="play"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M11 6l18 11-18 11z" fill="#2d1b69"/></svg></span></button></div><p class="ep">Episode 2: Hide and Seek</p></div>
+      <div><div class="player"><button type="button" data-v="PCkPZrbjdl4" aria-label="Play episode 3"><img src="/unicorn-hill-ep03.jpg" width="1280" height="720" alt="Unicorn Hill · The Little Lost Star" loading="lazy"><span class="play"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M11 6l18 11-18 11z" fill="#2d1b69"/></svg></span></button></div><p class="ep">Episode 3: The Little Lost Star</p></div>
     </div>
     <p><a class="btn light" href="https://www.youtube.com/playlist?list=PLclhLVI7X1h0" rel="noopener" target="_blank">All episodes on YouTube</a></p>
     <p class="note">The video loads from YouTube when you press play.</p>
