@@ -35,13 +35,6 @@ all('.livro button').forEach(b=>b.onclick=()=>{const i=b.querySelector('img'),d=
 all('[data-yt]').forEach(a=>a.onclick=e=>{if(e.ctrlKey||e.metaKey||a.classList.contains('on'))return;e.preventDefault();const f=document.createElement('iframe');
  f.src=`https://www.youtube-nocookie.com/embed/${a.dataset.yt}?list=PLclhLVI7X1h0&autoplay=1&rel=0`;f.title=a.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
  const s=document.createElement('span');s.className='ecra play on';s.append(f);a.replaceWith(s)});
-/* loja da Amazon do país de quem visita: primeiro o fuso horário (diz onde a pessoa está), depois a língua da página.
-   A língua do navegador não serve: um computador em inglês em Portugal ia parar à Amazon.com. */
-{let z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
- const pg=document.documentElement.lang,daPg=pg==='fr'?'fr':pg==='pt'||pg==='es'?'es':'com';
- const quer=/Lisbon|Madeira|Azores|Madrid|Canary|Ceuta|Andorra/.test(z)?'es':/Paris|Brussels|Luxembourg|Monaco/.test(z)?'fr':/Berlin|Busingen|Vienna|Zurich/.test(z)?'de':/London|Dublin|Belfast|Jersey|Guernsey|Isle_of_Man/.test(z)?'co.uk':/^America|^US|^Canada|Honolulu/.test(z)?'com':daPg;
- all('[data-asin]').forEach(a=>{const q=a.dataset.stores.split(' ').includes(quer)?quer:'com';a.href=q==='com'&&a.dataset.com||`https://www.amazon.${q}/dp/${a.dataset.asin}`});
- all('[data-loja]').forEach(b=>b.textContent='.'+quer);all('.lojas a').forEach(a=>a.hidden=a.textContent==='.'+quer)}
 all('.lang a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('kolorumo-lang',a.dataset.l)}catch(e){}}));
 addEventListener('click',e=>all('.lang[open]').forEach(d=>d.contains(e.target)||d.removeAttribute('open')));
 }
