@@ -84,7 +84,7 @@ nav a[aria-current] i{display:block}
 .fala{position:relative;background:#fff;border:var(--line);border-radius:22px 26px 20px 28px;padding:10px 14px;font-weight:800;line-height:1.25;color:var(--ink);margin:0 0 22px;min-height:71px;display:grid;place-items:center}
 .fala::after{content:"";position:absolute;left:50%;bottom:-11px;width:18px;height:18px;margin-left:-9px;background:#fff;border:var(--line);border-top:0;border-left:0;transform:rotate(45deg)}
 .quatro .fala{font-size:18px;margin:0 0 22px}
-.gente{align-items:end}.gente img{height:136px;margin:0 auto 6px}
+.modos{align-items:start}.modos img{height:112px!important}.gente{align-items:end}.gente.modos{align-items:start}.gente img{height:136px;margin:0 auto 6px}
 .sessao{display:grid;grid-template-columns:1.75fr 1fr;gap:44px;align-items:center;padding-top:40px}
 .sessao .tv{width:100%;border-radius:44px;padding:22px 22px 44px}.sessao .tv .ecra{border-radius:26px}.sessao .tv b{bottom:14px;right:40px;width:17px;height:17px}
 .play{text-decoration:none}.play::after{content:"";position:absolute;inset:0;margin:auto;width:92px;height:92px;border-radius:50%;border:var(--line);box-shadow:0 5px 0 var(--ink);background:var(--pink) url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34"><path d="M12 8l15 9-15 9z" fill="%232d1b69" stroke="%232d1b69" stroke-width="2" stroke-linejoin="round"/></svg>') center/52px no-repeat;transition:transform .2s cubic-bezier(.3,1.7,.5,1)}
@@ -121,6 +121,7 @@ footer{background:var(--ink);position:relative}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;padding-top:26px;padding-bottom:30px}
 footer a,footer span{color:#fff;font-size:16px}footer span{margin-right:auto}
 
+nav:has(a:nth-child(5)){gap:14px}nav:has(a:nth-child(5)) a{font-size:18px;gap:6px}nav:has(a:nth-child(5)) a::before{width:68px;height:21px}nav:has(a:nth-child(5)) a i{left:74px}
 @media(max-width:1120px){nav{gap:12px}nav a{font-size:18px;gap:6px}nav a::before{width:84px;height:26px}nav a i{left:88px}}
 @media(max-width:1080px){.ola .zuri,.casa,.flores{display:none}.est .arv{width:130px;left:-14px}.est .arv.d{right:-14px}}
 @media(max-width:960px){header .logo svg{width:150px}header .wrap{height:auto;flex-wrap:wrap;gap:4px 10px;padding-top:8px;padding-bottom:11px}nav{order:3;width:100%;margin:0;justify-content:space-between}.lang{margin-left:auto}}
