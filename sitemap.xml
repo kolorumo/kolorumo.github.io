@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kolorumo.com/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://kolorumo.com/pt/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/"/>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://kolorumo.com/es/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/"/>
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://kolorumo.com/fr/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/"/>
@@ -377,5 +377,149 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/app-privacy.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/app-privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/app-privacy.html"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/books/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/books/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/livros/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/libros/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/livres/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/books/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/pt/livros/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/books/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/livros/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/libros/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/livres/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/books/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/es/libros/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/books/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/livros/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/libros/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/livres/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/books/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/fr/livres/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/books/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/livros/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/libros/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/livres/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/books/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/show/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/show/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/serie/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/serie/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/serie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/show/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/pt/serie/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/show/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/serie/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/serie/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/serie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/show/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/es/serie/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/show/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/serie/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/serie/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/serie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/show/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/fr/serie/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/show/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/serie/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/serie/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/serie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/show/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/activities/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/activities/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/atividades/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/actividades/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/activites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/activities/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/pt/atividades/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/activities/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/atividades/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/actividades/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/activites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/activities/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/es/actividades/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/activities/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/atividades/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/actividades/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/activites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/activities/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/fr/activites/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/activities/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/atividades/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/actividades/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/activites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/activities/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/about/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/sobre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/sobre/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/about/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/pt/sobre/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/sobre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/sobre/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/about/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/es/sobre/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/sobre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/sobre/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/about/"/>
+  </url>
+  <url>
+    <loc>https://kolorumo.com/fr/a-propos/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kolorumo.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kolorumo.com/pt/sobre/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kolorumo.com/es/sobre/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kolorumo.com/fr/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kolorumo.com/about/"/>
   </url>
 </urlset>
